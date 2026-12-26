@@ -121,4 +121,3 @@ if username:
     if st.button("Simpan Semua"):
         save_data(data)
         st.success("Data tersimpan untuk user ini.")
-
